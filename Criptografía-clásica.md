@@ -1,0 +1,1 @@
+La palabra criptografía se compone de dos vocablos, cripto que es cifrar u ocultar y grafos que es escritura.
